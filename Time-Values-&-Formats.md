@@ -8,12 +8,12 @@ Player Time & Weather can accept conventional time values in 24-hour format or a
 ## By Event Name
 Minecraft has certain specific events which happen at set times throughout the day. Remembering these events by name is often easier than remembering arbitrary tick counts or time values. For this reason some commands accept the following event names:
 
-|   Name   | Conventional Time Value |
-|:--------:|:-----------------------:|
-| midnight | 00:00                   |
-| sunrise  | 05:00                   |
-| morning  | 06:00                   |
-| day      | 07:00                   |
-| noon     | 12:00                   |
-| sunset   | 18:00                   |
-| night    | 19:00                   |
+|   Name   | Conventional Time Value | Time in Minecraft Ticks |
+|:--------:|:-----------------------:|:-----------------------:|
+| midnight |                   00:00 |                   18000 |
+| sunrise  |                   05:00 |                   23000 |
+| morning  |                   06:00 |                       0 |
+| day      |                   07:00 |                    1000 |
+| noon     |                   12:00 |                    6000 |
+| sunset   |                   18:00 |                   12000 |
+| night    |                   19:00 |                   13000 |
