@@ -1,9 +1,9 @@
-Minecraft uses game ticks to track time internally but it's not a particularly user friendly concept. Briefly, a tick in Minecraft is 0.2777777777(etc) seconds. It works out to exactly 1000 ticks per in-game hour and 24000 ticks per in-game day. Further 0 ticks represents the start of daylight (6:00 in-game) rather than midnight as one might expect. You can read more on this [here](https://minecraft.gamepedia.com/Day-night_cycle).
+Minecraft uses game ticks to track time internally but it's not a particularly user friendly concept. Briefly, a tick in Minecraft is ![0.277repeating7](https://render.githubusercontent.com/render/math?math=0.2\overline{7}) seconds. It works out to exactly 1000 ticks per in-game hour and 24000 ticks per in-game day. Further 0 ticks represents the start of daylight (6:00 in-game) rather than midnight as one might expect. You can read more on this [here](https://minecraft.gamepedia.com/Day-night_cycle).
 
 To simplify this for users, Player Time & Weather accepts 24-hour Hours:Minutes format as well as "event names" matching certain in-game events. These are described in this document.
 
 ## By Conventional Time Values
-Player Time & Weather can accept conventional time values in 24-hour format or an hour value. Thus `8:30` is eight hours and thirty minutes after midnight and `10` is simply ten hours and zero minutes after midnight. Behind the scenes PT&W calculates the total number of minutes since midnight, multiplies by 16.6666, and rounds to a whole number of ticks before passing the result to Minecraft.
+Player Time & Weather can accept conventional time values in 24-hour format or an hour value. Thus `8:30` is eight hours and thirty minutes after midnight and `10` is simply ten hours and zero minutes after midnight. Behind the scenes PT&W calculates the total number of minutes since midnight, multiplies by the number of ticks in a minute (![16.66repeating6](https://render.githubusercontent.com/render/math?math=16.\overline{6})), and rounds to a whole number of ticks before passing the result to Minecraft.
 
 ## By Event Name
 Minecraft has certain specific events which happen at set times throughout the day. Remembering these events by name is often easier than remembering arbitrary tick counts or time values. For this reason some commands accept the following event names:
