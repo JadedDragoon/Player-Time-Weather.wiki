@@ -23,4 +23,4 @@ The `ptw.status` node is required for any command of the plugin to function.
 
 
 ## Known Issues
-* **bPermissions**: Global negation of permission nodes does not work. I'm investigating the issue but suspect this may be unsolvable on my end. Workaround: none.
+* **bPermissions**: Global negation of permission nodes does not work. I'm investigating the issue but suspect this may be unsolvable on my end. Workaround: For now you must negate nodes in each world you wish them denied in.
