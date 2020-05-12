@@ -10,13 +10,13 @@ Minecraft has certain specific events which happen at set times throughout the d
 
 |   Name   | Conventional Time Value | Time in Minecraft Ticks |
 |:--------:|------------------------:|------------------------:|
-| midnight |                   00:00 |                   18000 |
 | sunrise  |                   05:00 |                   23000 |
 | morning  |                   06:00 |                       0 |
 | day      |                   07:00 |                    1000 |
 | noon     |                   12:00 |                    6000 |
 | sunset   |                   18:00 |                   12000 |
 | night    |                   19:00 |                   13000 |
+| midnight |                   00:00 |                   18000 |
 
 ## Relative Time
 The `/ptw rtset` command also uses these time formats, but it behaves a little differently from `/ptw tset`. If you give `rtset` an event name or a 24-hour formatted time Player Time & Weather will set your relative time in such a way that the _outcome_ is the specified time. However, if you give it a number of ticks it will advance your relative time by the number of ticks specified regardless of the result. In either case, once your apparent time is change time will continue to advance along with the actual time... maintaining the relative adjustment between them.
