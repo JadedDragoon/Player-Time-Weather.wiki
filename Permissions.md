@@ -1,5 +1,7 @@
 **Note: Permissions are an experimental feature and are not guaranteed to work with all permissions plugins. Also see Known Issues below. If you experience any issues with them please [submit a ticket](https://github.com/JadedDragoon/Player-Time-Weather/issues).**
 
+_Permissions were added in 0.5.0_b1_
+
 _Player Time & Weather officially supports [LuckPerms](https://luckperms.net/)._
 
 ## Overarching Design
