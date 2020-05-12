@@ -1,5 +1,3 @@
-# Permissions
-
 **Note: Permissions are an experimental feature and are not guaranteed to work with all permissions plugins. Also see Known Issues below.**
 
 _Player Time & Weather officially supports [LuckPerms](https://luckperms.net/)._
