@@ -10,16 +10,16 @@ The `ptw.status` node is required for any command of the plugin to function.
 
 ## Permissions List
 
-| permission node |  commands                      |
-|:----------------|:------------------------------:|
-| ptw.*           |  _all_                         |
-| ptw.status      |  /ptw & /ptw status (required) |
-| ptw.tset        |  /ptw tset                     |
-| ptw.rtset       |  /ptw rtset                    |
-| ptw.wset        |  /ptw wset                     |
-| ptw.sync        |  /ptw sync                     |
-| ptw.tsync       |  /ptw tsync                    |
-| ptw.wsync       |  /ptw wsync                    |
+| permission node | commands                        |
+|:----------------|:-------------------------------:|
+| ptw.*           | _all_                           |
+| ptw.status      | /ptw & /ptw status _(required)_ |
+| ptw.tset        | /ptw tset                       |
+| ptw.rtset       | /ptw rtset                      |
+| ptw.wset        | /ptw wset                       |
+| ptw.sync        | /ptw sync                       |
+| ptw.tsync       | /ptw tsync                      |
+| ptw.wsync       | /ptw wsync                      |
 
 
 ## Known Issues
