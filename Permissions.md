@@ -14,7 +14,7 @@ The `ptw.status` node is required for any command of the plugin to function.
 
 | permission node | commands                        |
 |:----------------|:-------------------------------:|
-| ptw.*           | _all_                           |
+| ptw.*           | _all_ (see [Known Issues](https://github.com/JadedDragoon/Player-Time-Weather/wiki/Permissions#known-issues))        |
 | ptw.status      | /ptw & /ptw status _(required)_ |
 | ptw.tset        | /ptw tset                       |
 | ptw.rtset       | /ptw rtset                      |
@@ -25,4 +25,5 @@ The `ptw.status` node is required for any command of the plugin to function.
 
 
 ## Known Issues
-* **bPermissions**: Global negation of `ptw.*` does not work. _Workaround_: globally negate specific command permissions instead... then re-allow them in specific worlds as needed
+* *bPermissions* && *GroupManager*:
+  * Global negation of `ptw.*` does not work as intended. It disables all commands but then cannot be overridden to allow commands individually. I do not know if this is an issue with these plugins or an issue with the underlying SuperPerms in bukkit/spigot. **Workaround**: globally negate specific command permissions instead... then re-allow them in specific worlds as needed
