@@ -26,4 +26,4 @@ The `ptw.status` node is required for any command of the plugin to function.
 
 ## Known Issues
 * *bPermissions* && *GroupManager*:
-  * Global negation of `ptw.*` does not work as intended. It disables all commands but then cannot be overridden to allow commands individually. I do not know if this is an issue with these plugins or an issue with the underlying SuperPerms in bukkit/spigot. **Workaround**: globally negate specific command permissions instead... then re-allow them in specific worlds as needed
+  * Global negation of `ptw.*` does not work as intended. It disables all commands as expected but then cannot be overridden to allow commands individually. I do not know if this is an issue with these plugins or an issue with the underlying SuperPerms in bukkit/spigot. **Workaround**: globally negate specific command permissions instead... then re-allow them in specific worlds as needed
